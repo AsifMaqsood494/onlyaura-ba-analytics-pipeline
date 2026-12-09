@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ONLYAURA · Live Data Pipeline</title>
+<style>
+:root{--bg:#F1F5F2;--card:#fff;--tx:#1F2937;--mu:#6B7280;--ln:#E5E7EB;--g:#2E5A44;--g2:#52796F;--sand:#D4A373;--gold:#E9C46A;--mint:#84A98C;--navy:#264653;--bad:#C8553D;--soft:#F8F9FA}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1411;--card:#17201b;--tx:#E5ECE8;--mu:#9AA8A0;--ln:#2a3830;--g:#5FA37E;--navy:#5FA3B8;--soft:#101713}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--tx);font:13px/1.45 "Segoe UI",system-ui,Arial,sans-serif}
+.w{max-width:1360px;margin:0 auto;padding:16px}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between;margin-bottom:10px}
+h1{margin:0;font-size:22px;color:var(--g);letter-spacing:.5px}h1 small{display:block;font-size:12px;color:var(--mu);font-weight:400;letter-spacing:0}
+.pill{padding:3px 10px;border-radius:99px;font-size:11px;font-weight:600;background:var(--soft);border:1px solid var(--ln)}
+.pill.run{color:#8a6d00;background:#fff6d6;border-color:var(--gold)}.pill.ok{color:#fff;background:var(--g);border-color:var(--g)}.pill.bad{color:#fff;background:var(--bad);border-color:var(--bad)}
+.live{color:#fff;background:var(--g2)}.snap{color:#5b4300;background:var(--gold)}
+button{font:inherit;font-weight:600;padding:7px 12px;border-radius:9px;border:1px solid var(--ln);background:var(--card);color:var(--tx);cursor:pointer}
+button.p{background:var(--g);color:#fff;border-color:var(--g)}button:hover{filter:brightness(.96)}
+.bar{height:6px;background:var(--ln);border-radius:9px;overflow:hidden;margin-bottom:14px}.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--g),var(--mint));transition:width .4s}
+.g{display:grid;gap:12px;margin-bottom:12px}.g3{grid-template-columns:230px minmax(0,1fr) 270px}.g2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr))}
+@media(max-width:980px){.g3{grid-template-columns:1fr}}
+.c{background:var(--card);border:1px solid var(--ln);border-radius:14px;padding:12px 14px;min-width:0}
+h2{margin:0 0 8px;font-size:12px;text-transform:uppercase;letter-spacing:.8px;color:var(--g2)}
+.st{list-style:none;margin:0;padding:0}.st li{display:flex;gap:9px;align-items:flex-start;padding:7px 0;border-bottom:1px dashed var(--ln)}
+.st .ic{width:22px;height:22px;border-radius:50%;border:2px solid var(--ln);flex:none;display:grid;place-items:center;font-size:12px;color:#fff}
+.st .run .ic{border-color:var(--g);border-top-color:transparent;animation:sp 0.8s linear infinite}.st .done .ic{background:var(--g);border-color:var(--g)}.st .fail .ic{background:var(--bad);border-color:var(--bad)}
+.st b{display:block}.st small{color:var(--mu)}@keyframes sp{to{transform:rotate(360deg)}}
+.br{border:1px solid var(--ln);border-radius:10px;overflow:hidden;background:var(--soft)}
+.br .tb{display:flex;gap:6px;align-items:center;padding:7px 10px;background:var(--card);border-bottom:1px solid var(--ln)}
+.br .tb s{width:9px;height:9px;border-radius:50%;background:#ff5f57}.br .tb s:nth-child(2){background:#febc2e}.br .tb s:nth-child(3){background:#28c840}
+.url{flex:1;font:12px Consolas,monospace;background:var(--soft);border:1px solid var(--ln);border-radius:7px;padding:3px 9px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:8px 10px}.chip{font-size:11px;padding:2px 8px;border-radius:99px;background:var(--g);color:#fff}.chip.l{background:var(--navy)}
+.tk{height:70px;overflow:hidden;padding:0 10px 8px;font:11px Consolas,monospace;color:var(--mu)}.tk div{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tw{max-height:300px;overflow:auto;margin-top:10px;border:1px solid var(--ln);border-radius:10px}
+table{width:100%;border-collapse:collapse;font-size:12px}th{position:sticky;top:0;background:var(--g);color:#fff;text-align:left;padding:5px 8px}td{padding:4px 8px;border-bottom:1px solid var(--ln);white-space:nowrap;max-width:300px;overflow:hidden;text-overflow:ellipsis}
+tr.n{animation:fi .6s}@keyframes fi{from{background:var(--gold)}}
+.b{font-size:10px;padding:1px 7px;border-radius:99px;color:#fff}.b.I{background:var(--g2)}.b.S{background:var(--bad)}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:8px}.kp div{background:var(--soft);border-radius:10px;padding:8px 10px}.kp b{display:block;font-size:22px;color:var(--g)}.kp span{font-size:11px;color:var(--mu)}
+.r{display:grid;grid-template-columns:92px 1fr 70px;gap:8px;align-items:center;margin:6px 0;font-size:12px}
+.tr{position:relative;height:12px;background:var(--soft);border-radius:7px}.tr i{position:absolute;left:0;top:0;bottom:0;border-radius:7px;transition:width .25s;background:var(--g)}.tr u{position:absolute;top:-3px;bottom:-3px;width:2px;background:var(--tx)}
+.r b{text-align:right}svg{width:100%;height:auto;display:block}
+.fl{list-style:none;margin:0;padding:0;max-height:250px;overflow:auto}.fl li{display:flex;justify-content:space-between;gap:8px;padding:5px 0;border-bottom:1px solid var(--ln);font:12px Consolas,monospace}.fl a{color:var(--g2);text-decoration:none}
+.ck{font-size:12px}.ck div:before{content:"✓ ";color:var(--g);font-weight:700}.ck div.x:before{content:"✗ ";color:var(--bad)}
+#log{height:250px;overflow:auto;background:#0f1a15;color:#cfe3d8;border-radius:10px;padding:8px 10px;font:11.5px Consolas,monospace}#log .warn{color:var(--gold)}#log .err{color:#ff8a73}#log .ok{color:#8be0ae}
+#fin{display:none}#fin iframe{width:100%;height:760px;border:1px solid var(--ln);border-radius:12px;background:#fff}
+</style></head><body><div class="w">
+<header><h1>ONLYAURA<small>Live data pipeline · fetch → classify → simulate → save</small></h1>
+<div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center"><span id="src" class="pill">source: –</span><span id="stt" class="pill">starting…</span>
+<button class="p" onclick="run('live')">▶ Run live</button><button onclick="run('snapshot')">Run offline</button><button onclick="api('/open-folder')">📂 Open output folder</button><button onclick="window.open('/dashboard')">Dashboard ↗</button></div></header>
+<div class="bar"><i id="pg"></i></div>
+<div class="g g3">
+<div class="c"><h2>Pipeline</h2><ul class="st" id="st"></ul></div>
+<div class="c"><h2>Live browser · fetching catalog</h2>
+<div class="br"><div class="tb"><s></s><s></s><s></s><div class="url" id="url">waiting…</div></div><div class="chips" id="chips"></div><div class="tk" id="tk"></div></div>
+<div class="tw"><table><thead><tr><th>SKU</th><th>Product</th><th>Category</th><th>Sub-category</th><th>PKR</th><th>Stock</th></tr></thead><tbody id="tb"></tbody></table></div></div>
+<div class="c"><h2>Catalog counters</h2><div class="kp"><div><b id="k1">0</b><span>products found</span></div><div><b id="k2">0</b><span>in stock</span></div><div><b id="k3">0</b><span>sold out</span></div><div><b id="k4">0</b><span>categories</span></div></div>
+<h2 style="margin-top:14px">By category</h2><div id="cats"></div></div>
+</div>
+<div class="g g2">
+<div class="c"><h2>Sales simulation · BA vs target</h2><div id="bas"><span class="n">waiting for step 3…</span></div></div>
+<div class="c"><h2>Daily revenue (live)</h2><div id="day"></div><div id="tkr" class="tk" style="height:48px;padding:6px 0 0"></div></div>
+</div>
+<div class="g g2">
+<div class="c"><h2>Saved to your directory</h2><ul class="fl" id="fl"></ul></div>
+<div class="c"><h2>Integrity checks</h2><div class="ck" id="ck"></div></div>
+<div class="c"><h2>Console</h2><div id="log"></div></div>
+</div>
+<div class="c" id="fin"><h2>Finished · interactive dashboard (served from your folder)</h2><div class="kp" id="fk" style="grid-template-columns:repeat(auto-fit,minmax(130px,1fr));margin-bottom:10px"></div><iframe id="fr" title="dashboard"></iframe></div>
+</div>
+<script>
+const $=i=>document.getElementById(i),fm=n=>Math.round(n).toLocaleString('en-US');
+const STEPS=['Fetch catalog','Classify products','Stores & BAs','Simulate sales','Write Excel','Power BI theme','HTML dashboard'];
+const CL=['#2E5A44','#D4A373','#52796F','#E9C46A','#84A98C','#264653'];
+let S;const isW=d=>[0,5,6].includes((d-1)%7);
+function reset(){S={cats:{},n:0,i:0,o:0,days:Array(27).fill(0),ba:{},tg:{},done:0,t0:{}};
+$('st').innerHTML=STEPS.map((s,i)=>`<li id="s${i+1}"><span class="ic"></span><div><b>${i+1}. ${s}</b><small id="n${i+1}">pending</small></div></li>`).join('');
+['chips','tk','tb','cats','fl','ck','log','tkr'].forEach(i=>$(i).innerHTML='');$('bas').innerHTML='<span style="color:var(--mu)">waiting for step 3…</span>';
+['k1','k2','k3','k4'].forEach(i=>$(i).textContent=0);$('pg').style.width='0';$('fin').style.display='none';$('url').textContent='waiting…';drawDay()}
+function pill(t,c){$('stt').textContent=t;$('stt').className='pill '+c}
+function drawDay(){const m=Math.max(1,...S.days);$('day').innerHTML='<svg viewBox="0 0 540 180">'+S.days.map((v,i)=>{const h=v/m*130,x=8+i*19.6;return `<rect x="${x}" y="${145-h}" width="15" height="${h}" rx="3" fill="${isW(i+1)?'#D4A373':'#2E5A44'}"/>`+(i%3==0?`<text x="${x+7}" y="165" font-size="10" text-anchor="middle" fill="#9aa">${i+1}</text>`:'')}).join('')+'</svg>'}
+function drawBA(){const m=Math.max(1,...Object.values(S.tg).map(t=>t*1.12));$('bas').innerHTML=Object.entries(S.ba).map(([k,b])=>{const a=b.rev/S.tg[k].t;return `<div class="r"><span>${S.tg[k].n}</span><div class="tr"><i style="width:${b.rev/m*100}%;background:${a>=.95?'var(--g)':a>=.7?'var(--gold)':'var(--bad)'}"></i><u style="left:${S.tg[k].t/m*100}%"></u></div><b>${(a*100).toFixed(0)}%</b></div>`}).join('')}
+function add(id,h,max){const e=$(id);e.insertAdjacentHTML('beforeend',h);while(max&&e.children.length>max)e.removeChild(e.firstChild);e.scrollTop=e.scrollHeight}
+function drawCats(){const e=Object.entries(S.cats).sort((a,b)=>b[1]-a[1]),m=Math.max(1,...e.map(x=>x[1]));$('cats').innerHTML=e.map((c,i)=>`<div class="r" style="grid-template-columns:90px 1fr 34px"><span>${c[0]}</span><div class="tr"><i style="width:${c[1]/m*100}%;background:${CL[i%6]}"></i></div><b>${c[1]}</b></div>`).join('');$('k4').textContent=e.length}
+function H(e){switch(e.t){
+case'reset':reset();break;
+case'meta':$('src').textContent=e.source==='live'?'● LIVE · '+e.base:'● OFFLINE SNAPSHOT';$('src').className='pill '+(e.source==='live'?'live':'snap');break;
+case'log':add('log',`<div class="${e.lvl}">[${e.ts}] ${e.msg}</div>`,300);break;
+case'step':{const li=$('s'+e.id);li.className=e.state;$('n'+e.id).textContent=e.note||e.state;if(e.state==='run')pill('running · step '+e.id,'run');
+if(e.state==='done'){S.done++;$('pg').style.width=S.done/7*100+'%'}if(e.state==='fail'){pill('failed','bad');li.querySelector('.ic').textContent='!'}
+if(e.state==='done')li.querySelector('.ic').textContent='✓';break}
+case'page':$('url').textContent=e.url;add('chips',`<span class="chip ${e.local?'l':''}">${e.local?'local':'HTTP '+e.status} · page ${e.n} · ${e.count} items · ${e.ms} ms</span>`);break;
+case'found':S.n++;e.stock==='I'?S.i++:S.o++;$('k1').textContent=S.n;$('k2').textContent=S.i;$('k3').textContent=S.o;add('tk',`<div>+ ${e.name} · PKR ${fm(e.price)}</div>`,5);break;
+case'product':{S.cats[e.cat]=(S.cats[e.cat]||0)+1;drawCats();add('tb',`<tr class="n"><td>${e.sku}</td><td title="${e.name}">${e.name}</td><td>${e.cat}</td><td>${e.sub}</td><td>${fm(e.price)}</td><td><span class="b ${e.stock}">${e.stock==='I'?'In Stock':'Sold Out'}</span></td></tr>`,60);$('tb').parentNode.parentNode.scrollTop=1e6;break}
+case'masters':e.bas.forEach(b=>{S.ba[b.id]={rev:0};S.tg[b.id]={t:b.target,n:b.name}});drawBA();break;
+case'sale':S.ba[e.ba].rev+=e.total;S.days[e.day-1]+=e.total;drawBA();drawDay();add('tkr',`<div>${e.txn} · ${e.date} · ${e.ba_name} · ${e.units}× ${e.name} = PKR ${fm(e.total)}</div>`,3);break;
+case'check':add('ck',`<div class="${e.ok?'':'x'}">${e.name}</div>`);break;
+case'file':add('fl',`<li><span>📄 ${e.rel}</span><span>${(e.size/1024).toFixed(1)} KB · <a href="/download?f=${encodeURIComponent(e.rel)}">download</a></span></li>`);break;
+case'done':pill('finished in '+e.elapsed+' s','ok');$('fk').innerHTML=e.kpis.map(k=>`<div><b>${k[1]}</b><span>${k[0]}</span></div>`).join('');$('fin').style.display='block';$('fr').src='/dashboard?'+Date.now();break;
+case'error':pill('error','bad');break}}
+function api(u){fetch(u,{method:'POST'})}function run(m){fetch('/run?mode='+m,{method:'POST'})}
+reset();const es=new EventSource('/events');es.onmessage=m=>H(JSON.parse(m.data));es.onerror=()=>pill('connection lost – is onlyaura.py still running?','bad');
+</script></body></html>

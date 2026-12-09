@@ -1,0 +1,80 @@
+﻿
+FullName                                                                                                               
+--------                                                                                                               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\.venv                                                                 
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\app                                                                   
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data                                                                  
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\downloads                                                             
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover                                                       
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\logs                                                                  
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA                                                              
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\Auto downloader.py                                                    
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\cookies.txt                                                           
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\deepseek_powershell_20261127_3295e4.ps1                               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\files (2).zip                                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\firstaura_genrate.py                                                  
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\onlyaura.py                                                           
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA.zip                                                          
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\onlyauradashboard.xlsx                                                
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\onlyaura_backend_trace.py                                             
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\onlyaura_generate.py                                                  
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\project_structure.txt                                                 
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\setup_autogridstudio.py                                               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\app\seed                                                              
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\app\web                                                               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\app\seed\catalog_snapshot.json                                        
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\app\web\dashboard_template.html                                       
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\app\web\live.html                                                     
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\output                                                           
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\processed                                                        
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\raw                                                              
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\snapshot_2026-11-27.json                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\snapshot_2026-11-28.json                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\snapshot_2026-11-29.json                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\snapshot_2026-11-30.json                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\snapshot_latest.json                                             
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\output\ONLYAURA_BA_Dashboard.html                                
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\output\ONLYAURA_BA_Demo_Data.xlsx                                
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\output\ONLYAURA_Theme.json                                       
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\processed\ba_master.csv                                          
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\processed\product_master.csv                                     
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\processed\sales_data.csv                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\processed\store_master.csv                                       
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\raw\catalog_raw.json                                             
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\data\raw\products_page_1.json                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\update version that asked for file then give stack    
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\OnlyAura Catalog Dashboard - Claude.pdf               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\OnlyAura Catalog Dashboard.html                       
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\OnlyAura Catalog Dashboard.md                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\update version that asked for file then give stack\...
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\update version that asked for file then give stack\...
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\update version that asked for file then give stack\...
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\kashif handover\update version that asked for file then give stack\...
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\logs\run_20261128_215135.log                                          
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\logs\run_20261128_215532.log                                          
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\.vscode                                                      
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\app                                                          
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data                                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\logs                                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\.gitignore                                                   
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\onlyaura.py                                                  
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\README.md                                                    
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\requirements.txt                                             
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\run.bat                                                      
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\setup.bat                                                    
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\.vscode\launch.json                                          
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\.vscode\settings.json                                        
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\app\seed                                                     
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\app\web                                                      
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\app\seed\catalog_snapshot.json                               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\app\web\dashboard_template.html                              
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\app\web\live.html                                            
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data\output                                                  
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data\processed                                               
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data\raw                                                     
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data\output\.gitkeep                                         
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data\processed\.gitkeep                                      
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\data\raw\.gitkeep                                            
+D:\JobHunter_AI\master_data\my_projects\ONLYAURA\ONLYAURA\logs\.gitkeep                                                
+
+

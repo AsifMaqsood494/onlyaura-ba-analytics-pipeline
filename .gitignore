@@ -1,0 +1,77 @@
+# =====================================================================
+# ONLYAURA - Brand Ambassador Analytics Pipeline
+# =====================================================================
+
+# --- Python virtual environment (created by setup.bat) ---------------
+.venv/
+venv/
+env/
+ENV/
+
+# --- Python cache / build artefacts ----------------------------------
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage
+htmlcov/
+
+# --- Runtime logs (one file per run) ---------------------------------
+logs/*
+!logs/.gitkeep
+*.log
+
+# --- Generated data that is re-created on every run ------------------
+# Raw website responses and processed CSVs are rebuilt by onlyaura.py
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# NOTE: data/output/ (Excel, Power BI theme, HTML dashboard) IS committed on
+# purpose so visitors can open the results without running anything.
+# To keep it out of the repo instead, uncomment the next two lines:
+# data/output/*
+# !data/output/.gitkeep
+
+# --- Temporary / lock / backup files ---------------------------------
+~$*
+.~lock.*
+*.tmp
+*.temp
+*.bak
+*.swp
+*.orig
+
+# --- Secrets and local configuration ---------------------------------
+.env
+.env.*
+*.key
+*.pem
+secrets.json
+
+# --- Power BI local cache (keep the .pbix itself if you add one) -----
+.pbi/
+localSettings.json
+*.pbi-cache
+# *.pbix        <- uncomment to keep large report files out of Git
+
+# --- Editors and IDEs -------------------------------------------------
+.vscode/*
+!.vscode/settings.json
+!.vscode/launch.json
+.idea/
+*.code-workspace
+
+# --- Operating system files -------------------------------------------
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
