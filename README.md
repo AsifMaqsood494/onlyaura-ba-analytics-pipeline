@@ -6,7 +6,7 @@
 
 An end-to-end **retail & Brand Ambassador (BA) analytics pipeline**. One command fetches a real skincare catalog, builds a star-schema data model, validates it, and shows the whole process **live in your browser** while saving everything to disk, ready for Power BI or a standalone HTML dashboard.
 
-![Dashboard Preview](screenshots/dashboard.png)
+https://github.com/user-attachments/assets/ac907310-b36a-4711-975a-4738f165bd8c
 
 > [!WARNING]
 > **Data disclaimer.** Product catalog metadata (names, regular prices, stock status, URLs) is sourced from the public website [onlyaura.com.pk](https://onlyaura.com.pk). **Stores, brand ambassadors, targets and every transaction record are synthetic demo data** generated for portfolio demonstration. They do not represent real sales or real people. This project is independent and not affiliated with or endorsed by ONLYAURA.
